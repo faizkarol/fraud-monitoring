@@ -141,7 +141,7 @@ One thing it surfaced immediately: a spike of alerts on day 1 with few frauds ca
 ## Project structure
 
 ```
-fraud-monitoring-project/
+fraud-monitoring/
 ├── data/raw/          (dataset, not included)
 ├── notebooks/         (01 to 05)
 ├── dashboard/         (Power BI file)
